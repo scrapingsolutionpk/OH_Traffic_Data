@@ -19,7 +19,7 @@ os.makedirs(DOWNLOAD_FOLDER, exist_ok=True)
 ocr = RapidOCR()
 
 # Initialize Chrome WebDriver
-# driver = webdriver.Chrome()
+driver = webdriver.Chrome()
 driver.set_script_timeout(60)  # Timeout for async JavaScript fetch
 driver.get(SEARCH_URL)
 
